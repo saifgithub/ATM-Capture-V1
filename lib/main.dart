@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'screens/camera_screen.dart';
-import 'screens/review_screen.dart';
 import 'screens/about_screen.dart';
 
 void main() {
@@ -17,7 +16,6 @@ class AtmApp extends StatelessWidget {
       initialRoute: '/',
       routes: {
         '/': (_) => const CameraScreen(),
-        '/review': (ctx) => const SizedBox.shrink(),
         '/about': (_) => const AboutScreen(),
       },
     );

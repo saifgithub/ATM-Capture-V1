@@ -1,7 +1,6 @@
 import 'dart:async';
 import 'package:camera/camera.dart';
 import 'package:flutter/material.dart';
-import 'package:geolocator/geolocator.dart';
 import '../models/atm_location.dart';
 import '../services/asset_loader.dart';
 import '../services/location_service.dart';
